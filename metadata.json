@@ -1,0 +1,6 @@
+{
+  "name": "AQCC Electrical QA/QC Inspector",
+  "description": "Interactive electrical panel, cable schedule, and safe energization QA/QC commissioning simulation for Amaravati Quantum Computing Centre drawing O25163-E-SP-00-1L-0006.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

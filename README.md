@@ -1,20 +1,74 @@
+# ⚡ AQCC ELECTRICAL QA/QC INSPECTOR
+
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# 🏗️ AQCC ELECTRICAL QA/QC INSPECTOR
+
+### Smart Electrical Quality Assurance & Quality Control Management System
+
+![Project](https://img.shields.io/badge/Project-AQCC-003366?style=for-the-badge)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 🌟 ABOUT THE PROJECT
 
-View your app in AI Studio: https://ai.studio/apps/8c70fa49-35b8-44b4-bff6-3b5bc70a19b9
+The **AQCC Electrical QA/QC Inspector** is a web-based application designed to support electrical quality assurance and quality control activities.
 
-## Run Locally
+It helps streamline electrical inspections, quality monitoring, documentation, and project tracking.
 
-**Prerequisites:**  Node.js
+## 🚀 KEY FEATURES
+
+- ⚡ Electrical Inspection Management
+- 📋 QA/QC Inspection Tracking
+- 🔍 Quality Monitoring
+- 📊 Inspection Records & Reporting
+- 📁 Project Documentation
+- 🏗️ Electrical Work Progress Monitoring
+
+## 💻 TECHNOLOGY STACK
+
+| Technology | Purpose |
+|---|---|
+| ⚛️ React | User Interface |
+| 🔷 TypeScript | Application Development |
+| 🎨 CSS | Styling |
+| ⚡ Vite | Development & Build |
+| 🟢 Node.js | Runtime Environment |
+
+## 🛠️ INSTALLATION & SETUP
+
+**Prerequisites:** Node.js
+
+```bash
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+# Navigate to project
+cd aqcc-electrical-qa-qc-inspector
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+## 🎯 PROJECT OBJECTIVE
+
+To improve electrical inspection efficiency, maintain quality standards, and support systematic QA/QC documentation throughout the AQCC project.
+
+---
+
+<div align="center">
+
+### ⚡ QUALITY • SAFETY • EXCELLENCE ⚡
+
+**AQCC ELECTRICAL QA/QC INSPECTOR**
+
+*Developed for the AQCC Project*
+
+</div>
